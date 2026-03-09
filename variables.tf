@@ -1,32 +1,24 @@
 variable "resource_group_name" {
-  default = "terraform-windows-rg"
+  type = string
 }
 
 variable "location" {
-  default = "East US"
-}
-
-variable "vnet_name" {
-  default = "terraform-vnet"
-}
-
-variable "subnet_name" {
-  default = "terraform-subnet"
-}
-
-variable "vm_name" {
-  default = "terraform-win-vm"
+  type = string
 }
 
 variable "vm_size" {
-  default = "Standard_B2s"
+  type = string
+}
+
+variable "vm_count" {
+  type = number
 }
 
 variable "admin_username" {
-  default = "azureuser"
+  type = string
 }
 
 variable "admin_password" {
-  description = "Windows VM admin password"
-  sensitive   = true
+  type      = string
+  sensitive = true
 }
